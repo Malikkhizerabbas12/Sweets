@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+# Sitemap location (replace with your deployed sitemap URL)
+Sitemap: https://example.com/sitemap.xml
